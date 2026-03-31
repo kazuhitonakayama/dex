@@ -1,0 +1,44 @@
+{
+  "name": "@dex-agent/cli",
+  "version": "0.1.0",
+  "description": "dex — Your autonomous right hand. An OODA loop agent powered by Claude Code.",
+  "type": "module",
+  "bin": {
+    "dex": "./dist/cli.js"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsx src/cli.ts",
+    "test": "vitest",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "ooda",
+    "autonomous",
+    "agent",
+    "claude-code",
+    "ai",
+    "cli"
+  ],
+  "author": "kazuhito-nakayama",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^13.1.0",
+    "execa": "^9.5.2",
+    "pino": "^9.6.0",
+    "pino-pretty": "^13.0.0",
+    "ulid": "^2.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "tsup": "^8.4.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
+  }
+}
